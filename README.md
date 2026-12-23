@@ -2,7 +2,7 @@
 PengVIn x86-64 ABI 1.6. Uses PengVIn's built-in RICO, with no TrueKeys or other companion mod required.
 
 ## Start here
-Launch the original **PengVIn LSFG** after fully exiting any running game and launcher. This mod targets stock 0.3.1 (2aba0df3a036). Your existing keyboard profile is retained. The mod asks stock PengVIn to hide the pointer while the weapon or item wheel is active. Mouse selection still uses PengVIn's pointer tracking. A visible cursor request from another mod takes priority.
+Install in the **Mods** tab in PengVIn launcher. This mod targets stock 0.3.1 (2aba0df3a036). Your existing keyboard profile is retained. The mod asks stock PengVIn to hide the pointer while the weapon or item wheel is active. Mouse selection still uses PengVIn's pointer tracking. A visible cursor request from another mod takes priority.
 
 - Hotwiring uses your four movement keys for the left ring, including diagonals. Move the mouse for the right ring. The pink key cluster follows movement inside the left ring and returns to center when released. During hotwiring the mod requests an empty sprite for the stock left-stick prompt. Only the pink keys are drawn, with no background. If the game signature is unsupported the stock icon remains visible.
 - The map shortcut tries normal opening first. If it stalls, the mod requests pause from gameplay and sends one paired controller confirmation when the pause actions match the recorded menu. Another key press, mouse button or scroll cancels the pending attempt. The retry expires after 1.75 seconds. The JF map messages report fallback attempts.
