@@ -1,0 +1,7 @@
+name = "JF Native Controls • Touch"
+version = "1.3.3-linux.13"
+author = "jfmmm (upstream), local Linux adaptation"
+description = "JF mouse map, gym controls, quick items, Slim Jim and native phone touch."
+library = "libjf.so"
+enabled = true
+abi = "1.6"
