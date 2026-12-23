@@ -1,0 +1,220 @@
+1|Pause|PAD_OPTIONS
+1|First / Third person|SWITCH_CAMERA
+1|Context action / Interact|CONTEXT LOOT LOOT2 CONTEXT_Y INTERACT_LOCKON_Y MINIGAME_ACTION
+1|Focus|FOCUS_CAM FOCUS_CAM_HOLD
+1|Lock onto a person|INTERACT_LOCKON
+1|Map|MAP
+1|Menu select|GAME_MENU_ACCEPT FRONTEND_ACCEPT
+1|Click to select|CURSOR_ACCEPT
+1|Menu back|FRONTEND_CANCEL GAME_MENU_CANCEL
+1|Cancel with mouse|CURSOR_CANCEL
+1|Menu up|GAME_MENU_UP FRONTEND_UP
+1|Menu down|GAME_MENU_DOWN FRONTEND_DOWN
+1|Menu left|GAME_MENU_LEFT FRONTEND_LEFT
+1|Menu right|GAME_MENU_RIGHT FRONTEND_RIGHT
+1|Skip cutscene / sequence|SKIP_CUTSCENE SKIP_SEQUENCE
+1|Exit activity|MINIGAME_QUIT QUIT
+1|View notification|FEED_INTERACT FEED_INTERACT_HOLD
+1|Buy|SHOP_BUY
+1|Sell|SHOP_SELL
+1|Photo mode|OPEN_PHOTO_MODE PHOTO_MODE FRONTEND_PHOTO_MODE
+1|Open controls|JF_PANEL
+2|Move forward / Accelerate|MOVE_FORWARD
+2|Move back / Brake|MOVE_BACK
+2|Move / steer left|MOVE_LEFT
+2|Move / steer right|MOVE_RIGHT
+2|Walk / Partial press|PARTIAL_PRESS
+2|Sprint|SPRINT
+2|Jump|JUMP
+2|Enter / Exit vehicle|ENTER VEH_EXIT
+2|Crouch|DUCK
+2|Look behind|LOOK_BEHIND
+2|Pick up / Carry|PICKUP_CARRIABLE PICKUP_CARRIABLE2 PICKUP
+2|Drop carried item|DROP
+2|Greet / Defuse|INTERACT_POS INTERACT_LOCKON_POS EMOTE_GREET
+2|Threaten / Provoke|INTERACT_NEG INTERACT_LOCKON_NEG
+2|Rob|INTERACT_LOCKON_ROB
+2|Emote wheel|OPEN_EMOTE_WHEEL
+2|Swim up|DIVE_ASCEND
+2|Inspect item|ITEM_INSPECT_ZOOM
+2|Talk|TALK
+2|Use quick item|QUICK_USE_ITEM QUICK_USE_ITEM_ALT
+3|Fire / Attack|ATTACK
+3|Take cover|COVER COVER_AIM
+3|Reload|RELOAD
+3|Grab|MELEE_GRAPPLE MELEE_GRAPPLE_HOLD_ON MELEE_GRAPPLE_AUTO_GRAB
+3|Release grab|MELEE_GRAPPLE_RELEASE
+3|Switch firing mode|SWITCH_FIRING_MODE
+3|Toggle scope|TOGGLE_WEAPON_SCOPE
+3|Scope zoom in|SNIPER_ZOOM_IN_ONLY SNIPER_ZOOM_IN_SECONDARY
+3|Scope zoom out|SNIPER_ZOOM_OUT_ONLY SNIPER_ZOOM_OUT_SECONDARY
+3|Next weapon|NEXT_WEAPON SELECT_NEXT_WEAPON
+3|Previous weapon|PREV_WEAPON SELECT_PREV_WEAPON
+3|Holster weapon|TOGGLE_HOLSTER
+3|Drop weapon|DROP_WEAPON
+3|Drop ammo|DROP_AMMO
+3|Weapon wheel|OPEN_WHEEL_MENU
+4|Aim from a vehicle|VEH_CAR_AIM VEH_PASSENGER_AIM
+4|Reload in a vehicle|VEH_RELOAD
+4|Fire as passenger|VEH_PASSENGER_ATTACK
+4|Previous weapon in vehicle|VEH_SELECT_PREV_WEAPON
+4|Next weapon in vehicle|VEH_SELECT_NEXT_WEAPON
+4|Change seat|VEH_SHUFFLE
+4|Radio wheel|VEH_RADIO_WHEEL
+4|Previous station|VEH_PREV_RADIO
+4|Next track|VEH_NEXT_RADIO_TRACK
+4|Previous track|VEH_PREV_RADIO_TRACK
+4|Toggle headlights|VEH_HEADLIGHT
+4|Steer with mouse (hold)|JF_STEER
+5|Boost|VEH_CAR_BOOST
+5|Vehicle jump|VEH_JUMP
+5|Melee from vehicle|VEHICLE_MELEE
+5|Turn signal left|VEH_INDICATOR_LEFT
+5|Turn signal right|VEH_INDICATOR_RIGHT
+6|Roll left|VEH_PLANE_ROLL_LEFT_ONLY VEH_FLY_ROLL_LEFT_ONLY
+6|Roll right|VEH_PLANE_ROLL_RIGHT_ONLY VEH_FLY_ROLL_RIGHT_ONLY
+6|Pitch forward|VEH_FLY_PITCH_UP_ONLY VEH_PLANE_PITCH_UP_ONLY
+6|Pitch back|VEH_FLY_PITCH_DOWN_ONLY VEH_PLANE_PITCH_DOWN_ONLY
+6|Vertical flight mode|VEH_FLY_VERTICAL_FLIGHT_MODE
+6|Next weapon in aircraft|VEH_FLY_SELECT_NEXT_WEAPON
+6|Previous weapon in aircraft|VEH_FLY_SELECT_PREV_WEAPON
+7|Fire while parachuting|PARACHUTE_ATTACK
+7|Holster while parachuting|PARACHUTE_TOGGLE_HOLSTER
+8|Phone tracking|JF_TRACK
+8|End phone call|0xed3bb0ff 0x514cdf47
+8|Turn vehicle card page|0xe5840c9c
+9|Gym mode|JF_GYM
+9|Grip weights (hold)|JF_GRIP
+9|Push harder (tap)|JF_PUSH
+9|Hook fish|MINIGAME_FISHING_HOOK
+1|Pause|FRONTEND_PAUSE FRONTEND_PAUSE_ALTERNATE
+1|Message box confirm|0x79767699
+1|Message box back|0xe7d49e21
+1|Map legend|MAP_MENU_RIGHT
+1|Recenter map|MAP_MENU_LS
+1|Switch map view|MAP_MENU_RS
+1|Close map / Legend|MAP_MENU_CANCEL
+1|Set destination|0x094a0d55 0x16639d00
+1|Clear destination|0x6340fada
+1|View place on map|0x51aa7a35
+1|Photo studio (pause menu)|FRONTEND_PHOTO_MODE
+1|House radio volume|0x663c539b
+1|Next house radio station|0x46493f28
+1|Previous radar marker|0x098c0832 0x088cf0eb
+1|Next radar marker|0x7358e790
+1|Scroll up|DOCUMENT_SCROLL_UP_ONLY CURSOR_SCROLL_UP GAME_MENU_SCROLL_BACKWARD
+1|Scroll down|DOCUMENT_SCROLL_DOWN_ONLY CURSOR_SCROLL_DOWN GAME_MENU_SCROLL_FORWARD
+2|Crouch / Stealth|PAD_CIRCLE DUCK
+2|Push someone|0xc70bfbb8
+2|Sit (hold)|0x2eab0795
+2|Alternate loot|LOOT3
+2|Taunt|EMOTE_TAUNT
+2|Study with binoculars|INTERACT_LOCKON_STUDY_BINOCULARS
+2|Track animal|INTERACT_LOCKON_TRACK_ANIMAL
+2|Inspect target|INTERACT_LOCKON_TARGET_INFO
+2|Equip quick item|QUICK_EQUIP_ITEM
+3|Fire weapon|ATTACK PAD_R2
+3|Melee attack (hold for heavy)|MELEE_ATTACK MELEE_ATTACK_LIGHT MELEE_ATTACK_HEAVY MELEE_GRAPPLE_ATTACK MELEE_GRAPPLE_ATTACK_LIGHT MELEE_GRAPPLE_ATTACK_HEAVY MELEE_ATTACK_COMBO MELEE_GRAPPLE_ATTACK_HOLD_ON MELEE_ATTACK_HOLD_ON
+3|Switch weapons / items|0x7bf44e8b
+3|Previous item in slot (in weapon wheel)|0x1dfc62af
+3|Next item in slot (in weapon wheel)|0x038ac8cf
+3|Weapon info|0x2a0d44d3
+3|Use quick slot|0x2401939b 0xff9d2e42 0xa3c6d24e
+3|Use second quick slot|0xe356f3e4
+3|Previous hat style|0xcb73efb9 0x9352939d
+3|Next hat style|0x57260f88
+4|Radio track up|0x69cf4b1f
+4|Radio track down|0x7e8db55c
+4|Radio tab right|0x16f0c00f
+4|Holster in a vehicle|VEH_TOGGLE_HOLSTER
+4|Grappling hook|VEH_GRAPPLING_HOOK
+4|Zoom from boat|0x07ce1e61
+9|Dance prompt|0x17da4117
+-1|Menu cancel (script)|FRONTEND_RRIGHT SCRIPT_RRIGHT
+-1|Menu left stick click|FRONTEND_LS GAME_MENU_LS
+-1|Menu right stick click|FRONTEND_RS GAME_MENU_RS
+-1|Menu confirm button|FRONTEND_RDOWN
+-1|Map confirm|MAP_MENU_ACCEPT
+-1|Menu option|GAME_MENU_OPTION FRONTEND_X
+-1|Extra menu option|GAME_MENU_EXTRA_OPTION FRONTEND_Y
+-1|Next prompt page|PROMPT_PAGE_NEXT
+-1|Map point of interest|MAP_POI
+-1|Map option|MAP_MENU_OPTION
+-1|Extra map option|MAP_MENU_EXTRA_OPTION
+-1|Previous menu tab (alternate)|GAME_MENU_TAB_LEFT_SECONDARY
+-1|Next menu tab (alternate)|GAME_MENU_TAB_RIGHT_SECONDARY
+-1|Secondary social action|FRONTEND_SOCIAL_CLUB_SECONDARY
+-1|Radio / Item use|0xca856cec
+4|Radio / Previous option (vehicle)|0xb8cf12de
+-1|Script left shoulder|SCRIPT_LB
+-1|Script right trigger|SCRIPT_RT
+-1|Context left trigger|CONTEXT_LT
+-1|Context right trigger|CONTEXT_RT
+-1|Context confirm|CONTEXT_A CONTEXT_ACTION_ALT
+-1|Context back|CONTEXT_B
+-1|Secondary context action|CONTEXT_SECONDARY CONTEXT_X
+-1|Confirm prompt|0x085e9ac1
+-2|Cinematic shot|CINEMATIC_CAM_CHANGE_SHOT
+-2|Camera / Item prompt|0x7e29e406 0x465e9946
+-2|Triangle context prompts|0x55b98c7d 0x23a58864 0xf2bb78bb 0xf4d1b1f8 0x47496305 0xc231bb0f 0x1fea780a 0x3f6367b0
+-2|Square context prompts|0x0dfbe25b 0x6c1d0dca 0xfedbb790 0x71d60860 0x28ca46bf 0x9fb6cb2d 0xab8c1145 0xa9f2f468 0x7b247722
+-2|Right trigger prompt|0x0d1cac3e
+-3|Weapon slot shortcuts|0xc294bf44 0x16b3b441
+-4|Vehicle / Trailer prompts|0x20190ab4 0x51b5b887 0x23b3bdba 0x41e80497 0x5d1bfa76
+-4|Vehicle cancel prompt|0xbd4d8186
+-2|Lock-on confirm|INTERACT_LOCKON_A
+-2|First interaction option|INTERACT_OPTION1
+-2|Toggle lock-on|INTERACT_LOCKON_TOGGLE
+-1|Special shop action|SHOP_SPECIAL
+-1|Pay bounty|SHOP_BOUNTY
+-1|Change currency|SHOP_CHANGE_CURRENCY
+-3|Next wheel|SELECT_NEXT_WHEEL
+-3|Next radial slot|RADIAL_MENU_SLOT_NAV_NEXT
+-3|Previous radial slot|RADIAL_MENU_SLOT_NAV_PREV
+-1|Show HUD|REVEAL_HUD
+-1|Change radar mode|SELECT_RADAR_MODE
+-1|Multiplayer info|MULTIPLAYER_INFO
+-2|Release item|RELEASE
+-9|Right minigame action|MINIGAME_RIGHT_ACTION
+1|Menu select|CURSOR_ACCEPT FRONTEND_ACCEPT GAME_MENU_ACCEPT
+1|Menu back|CURSOR_CANCEL FRONTEND_CANCEL GAME_MENU_CANCEL
+3|Grab / Release|MELEE_GRAPPLE_RELEASE MELEE_GRAPPLE MELEE_GRAPPLE_HOLD_ON MELEE_GRAPPLE_AUTO_GRAB
+4|Cycle headlights|VEH_HEADLIGHT_NEXT
+3|Weapon wheel / Loadout (hold)|OPEN_VEHICLE_TRUNK_MENU OPEN_WHEEL_MENU 0xc294bf44 PAD_L1
+2|Open trunk / Storage and vehicle prompts|0x55b98c7d 0x23a58864 0xf2bb78bb 0xf4d1b1f8 0x47496305 0xc231bb0f 0x1fea780a 0x3f6367b0
+3|Switch weapons / items|SELECT_NEXT_WHEEL HUD_QUICK_SELECT_NEXT_WHEEL
+3|Equip hat, glasses, mask / Use item|0xca856cec
+1|House radio on / off|0xCA856CEC
+1|Open map|MAP
+-1|Controller View fallback|PAD_VIEW
+9|Lift / Gym effort|SCRIPT_RDOWN
+3|Wheel starting slots|0xac4bd4f1 0xC294BF44 0x16B3B441
+1|Map / Open locations|MAP_MENU_RIGHT
+1|Map / Close locations|0xb28245d7
+1|Map / Previous location|JF_MAP_UP
+1|Map / Next location|JF_MAP_DOWN
+1|Map / Recenter|MAP_MENU_LS
+1|Map / 3D view|MAP_MENU_RS
+1|Map / Add marker|MAP_MENU_OPTION
+1|Map / Set destination|MAP_MENU_ACCEPT
+1|Map / Exit|MAP_MENU_CANCEL
+1|Map / Invite Lucia or Jason|MAP_MENU_EXTRA_OPTION GAME_MENU_EXTRA_OPTION FRONTEND_Y
+1|Focus mode / Action|SPECIAL_ABILITY_ACTION
+2|Enter / Exit vehicle / Slim Jim|ENTER VEH_EXIT PAD_TRIANGLE
+2|Smash window|0x7b247722
+2|Eat / Drink / Use held item|0x7e29e406
+2|Inspect / Item prompt|0x465e9946
+2|Stow / Take stash bag / Confirm|CONTEXT_A CONTEXT_ACTION_ALT INTERACT_OPTION1
+3|Zombix / Heal|0x2401939b 0xff9d2e42 0xa3c6d24e
+3|Adrenaline|0xe356f3e4
+9|Gym / Grip, pull and return|JF_GRIP
+8|WAiNK IT / Scan target / Study|INTERACT_LOCKON_STUDY_BINOCULARS
+
+4|Radio / Turn on or off|0xCA856CEC
+4|Radio / Previous station|HUD_QUICK_SELECT_AUDIO_SELECTION_PREV
+4|Radio / Next option (vehicle)|HUD_QUICK_SELECT_AUDIO_SELECTION_NEXT
+4|Radio / Volume down|HUD_QUICK_SELECT_AUDIO_VOLUME_DECREASE
+4|Radio / Volume up|HUD_QUICK_SELECT_AUDIO_VOLUME_INCREASE
+4|Radio / Menu up (Vehicle)|0x69cf4b1f
+4|Radio / Menu down (On Demand)|0x7e8db55c
+4|Radio / Next tab|0x16f0c00f

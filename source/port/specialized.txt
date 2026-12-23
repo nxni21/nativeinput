@@ -1,0 +1,54 @@
+Radio volume down (in radio menu)
+Radio volume up (in radio menu)
+Radio tab left (in radio menu)
+Radio tab right (in radio menu)
+Buy
+Menu down
+Menu up
+Menu left
+Menu right
+View notification
+Sell
+Photo studio (pause menu)
+Message box confirm
+Message box back
+Map legend
+Recenter map
+Switch map view
+Close map / Legend
+Set destination
+Clear destination
+View place on map
+House radio volume
+Next house radio station
+Previous radar marker
+Next radar marker
+Scroll up
+Scroll down
+Swim up
+Inspect item
+Push someone
+Sit (hold)
+Alternate loot
+Study with binoculars
+Track animal
+Inspect target
+Tag target (binoculars)
+Swap items in hands
+Weapon info
+Previous hat style
+Next hat style
+Claw
+Previous weapon in vehicle
+Next weapon in vehicle
+Radio track up
+Radio track down
+Radio tab right
+Holster in a vehicle
+Grappling hook
+Zoom from boat
+Next weapon in aircraft
+Previous weapon in aircraft
+Holster while parachuting
+Turn vehicle card page
+Dance prompt
